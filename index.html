@@ -84,3 +84,361 @@
       color: #ffffff;
       padding: 64px 0;
       text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.1rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background-color: var(--amber);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--amber-hover);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: #ffffff;
+      border: 2px solid #94a3b8;
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.7rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 36px;
+    }
+
+    /* Grid Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.05);
+    }
+
+    .card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .step-badge {
+      display: inline-block;
+      background-color: var(--navy);
+      color: #fbbf24;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    /* Service Area Band */
+    .area-band {
+      background-color: #eef2f6;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .area-box {
+      background: var(--card);
+      border-left: 5px solid var(--amber);
+      border-radius: 8px;
+      padding: 24px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .area-box ul {
+      margin-top: 12px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    .area-box li {
+      margin-bottom: 6px;
+    }
+
+    /* Form */
+    .form-wrapper {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+      max-width: 680px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(15, 41, 66, 0.06);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    input:focus, textarea:focus {
+      outline: 2px solid var(--amber);
+      border-color: transparent;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background-color: var(--amber);
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: var(--amber-hover);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--navy-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #fbbf24;
+      text-decoration: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero h1 {
+        font-size: 2.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <div class="brand">Double J <span>Gulf Services</span></div>
+      <a href="#order-form" class="nav-cta">Request Delivery</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Reliable Dockside Supply Delivery for the Gulf Coast Oilfield</h1>
+      <p>Groceries, household essentials, and specialty items sourced, packed, and delivered directly to your dock—on schedule, every hitch.</p>
+      <div class="btn-group">
+        <a href="#order-form" class="btn btn-primary">Request a Dock Delivery</a>
+        <!-- REPLACE WITH YOUR REAL PHONE NUMBER BELOW -->
+        <a href="tel:+19855550199" class="btn btn-secondary">Call Dispatch: (985) 555-0199</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">What We Deliver</h2>
+      <p class="section-subtitle">Built for offshore vessels, rigs, shorebases, and crew quarters.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Groceries &amp; Galley Provisions</h3>
+          <p>Fresh produce, meats, dairy, frozen goods, dry pantry staples, and bulk beverages packed for offshore galleys and crew quarters.</p>
+        </div>
+        <div class="card">
+          <h3>Household &amp; Crew Essentials</h3>
+          <p>Cleaning supplies, paper goods, toiletries, laundry detergent, linens, and everyday camp or vessel necessities.</p>
+        </div>
+        <div class="card">
+          <h3>Specialty &amp; Hard-to-Find Items</h3>
+          <p>Custom crew requests, specific galley gear or hardware, bulk ice, and last-minute items standard grocery runs miss.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" style="padding-top: 10px;">
+    <div class="container">
+      <h2 class="section-title">How Dock Delivery Works</h2>
+      <p class="section-subtitle">Simple ordering from shorebase or vessel, with zero wasted crew time.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-badge">STEP 1</div>
+          <h3>Send Your List</h3>
+          <p>Submit your supply list below, by text, or by email—whether it is a standard weekly grocery run or a custom crew order.</p>
+        </div>
+        <div class="card">
+          <div class="step-badge">STEP 2</div>
+          <h3>We Source &amp; Pack</h3>
+          <p>We shop, consolidate, and pack your order carefully for dockside transfer so nothing arrives crushed or missing.</p>
+        </div>
+        <div class="card">
+          <div class="step-badge">STEP 3</div>
+          <h3>Direct-to-Dock Delivery</h3>
+          <p>We coordinate with your dock contact and deliver straight to the gate, slip, or staging area on time for crew change or departure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="area-band">
+    <div class="container">
+      <h2 class="section-title">Service Area &amp; Reliability</h2>
+      <p class="section-subtitle">Serving Louisiana Gulf Coast ports and oilfield docks.</p>
+      <div class="area-box">
+        <!-- EDIT YOUR EXACT PORTS / DOCKS BELOW -->
+        <p><strong>Ports &amp; Docks Served:</strong> Port Fourchon, Morgan City, Houma, Intracoastal City, Venice, and Cameron *(update this list with your exact coverage area)*.</p>
+        <ul>
+          <li><strong>Hotshot &amp; Short-Notice Runs:</strong> Fast turnaround available for urgent crew-change needs.</li>
+          <li><strong>Clear Itemized Receipts:</strong> Clean invoicing ready for company billing and galley budgets.</li>
+          <li><strong>Direct Communication:</strong> One point of contact from order confirmation to dock drop-off.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="order-form">
+    <div class="container">
+      <h2 class="section-title">Request a Dock Delivery</h2>
+      <p class="section-subtitle">Fill out the details below and we will confirm your order and delivery window.</p>
+      <div class="form-wrapper">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="Ee42fd91-87e5-485a-af8d-62f3a7604240" />
+          <input type="hidden" name="subject" value="New Dock Delivery Request - Double J Gulf Services" />
+          <input type="checkbox" name="botcheck" style="display: none;" />
+
+          <div class="form-group">
+            <label for="name">Contact Name &amp; Role</label>
+            <input type="text" id="name" name="name" placeholder="e.g., John Doe, Galley Steward" required />
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company / Vessel or Rig Name</label>
+            <input type="text" id="company" name="company" placeholder="e.g., M/V Gulf Runner" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(985) 555-0123" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="steward@company.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="dock">Dock / Port &amp; Slip Location</label>
+            <input type="text" id="dock" name="dock" placeholder="e.g., Port Fourchon, Slip 4" required />
+          </div>
+
+          <div class="form-group">
+            <label for="delivery-time">Target Delivery Date &amp; Time</label>
+            <input type="text" id="delivery-time" name="delivery_time" placeholder="e.g., Tomorrow at 6:00 AM" required />
+          </div>
+
+          <div class="form-group">
+            <label for="order-list">Supply List or Specialty Request</label>
+            <textarea id="order-list" name="order_list" placeholder="Paste your grocery, household, or specialty item list here..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Delivery Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <!-- REPLACE WITH YOUR REAL PHONE AND EMAIL BELOW -->
+      <p><strong>Double J Gulf Services</strong> &bull; Louisiana Gulf Coast</p>
+      <p style="margin-top: 6px;">
+        Dispatch: <a href="tel:+19855550199">(985) 555-0199</a> &bull;
+        Email: <a href="mailto:dispatch@doublejgulfservices.com">dispatch@doublejgulfservices.com</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
