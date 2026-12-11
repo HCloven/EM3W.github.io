@@ -68,6 +68,24 @@
       color: #fbbf24;
     }
 
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .nav-link:hover {
+      color: #fbbf24;
+    }
+
     .nav-cta {
       background-color: var(--amber);
       color: #ffffff;
@@ -253,6 +271,14 @@
       margin-bottom: 8px;
     }
 
+    .area-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
     /* Form */
     .form-wrapper {
       background: var(--card);
@@ -371,7 +397,10 @@
   <header>
     <div class="container nav-bar">
       <div class="brand">Double J <span>Gulf Services</span></div>
-      <a href="#order-form" class="nav-cta">Request Delivery</a>
+      <div class="nav-actions">
+        <a href="faq.html" class="nav-link">Accounts &amp; FAQ</a>
+        <a href="#order-form" class="nav-cta">Request Delivery</a>
+      </div>
     </div>
   </header>
 
@@ -488,6 +517,7 @@
           <li><strong>PO &amp; Commercial Account Ready:</strong> Clean, itemized receipts and administrative billing support for offshore operators.</li>
           <li><strong>Direct Communication:</strong> Seamless coordination from office confirmation to dockside drop-off.</li>
         </ul>
+        <a href="faq.html" class="area-link">Read Commercial Accounts &amp; Delivery FAQ &rarr;</a>
       </div>
     </div>
   </section>
@@ -587,7 +617,8 @@
       <p><strong>Double J Gulf Services</strong> &bull; Louisiana Gulf Coast</p>
       <p style="margin-top: 6px;">
         Dispatch: <a href="tel:+13374429396">(337) 442-9396</a> &bull;
-        Email: <a href="mailto:clovenhayden@gmail.com">clovenhayden@gmail.com</a>
+        Email: <a href="mailto:clovenhayden@gmail.com">clovenhayden@gmail.com</a> &bull;
+        <a href="faq.html">Commercial Accounts &amp; FAQ</a>
       </p>
     </div>
   </footer>
